@@ -232,106 +232,168 @@
 
         <!-- DEVELOPMENT LOG -->
         <section id="development" class="section">
-
             <p class="eyebrow">04 / DEVELOPMENT RECORD</p>
-            <h2>LEARNING & PROJECTS<span>.</span></h2>
-
+            <h2>LEARNING &amp; PROJECTS<span>.</span></h2>
             <p class="section-description">
-                Java programs, algorithm exercises, and multi-dimensional array
-                utilities built during coursework and hands-on practice.
+                A collection of Java coursework and programming exercises.
+                Each record includes a Codesnap image and the complete Java source code.
             </p>
 
             <div class="projects-grid">
-
-                <!-- 1. RangeSumRecursion -->
                 <article class="project-card hud-corners">
                     <div class="project-top">
-                        <span class="panel-label">LOG-01 // RECURSION &amp; VALIDATION</span>
-                        <span class="project-badge verified">COMPILED</span>
+                        <span class="panel-label">MIDTERM TASK 01 // ARRAYS</span>
+                        <span class="project-badge">JAVA</span>
                     </div>
-
-                    <h3>RangeSumRecursion.java</h3>
-                    <p class="project-desc">
-                        Recursively sums integers across a two-digit range with input
-                        validation (<code>10–99</code>) and exception handling for
-                        non-integer and out-of-range inputs.
-                    </p>
-
-                    <div class="tech-tags">
-                        <span>JAVA</span>
-                        <span>RECURSION</span>
-                        <span>TRY-CATCH</span>
-                    </div>
-
+                    <h3>MatrixSums.java</h3>
+                    <p class="project-desc">Accepts nine integers in a 3×3 matrix, then calculates every row sum, column sum, and both diagonal sums. It can repeat the process for another input.</p>
+                    <div class="tech-tags"><span>JAVA</span><span>2D ARRAYS</span><span>MATRICES</span></div>
                     <details class="code-drawer">
                         <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
                         <div class="drawer-body">
-                            <img src="RangeSumRecursion.jpg" alt="RangeSumRecursion.java codesnap" class="codesnap-img">
-                            <pre><code>import java.util.InputMismatchException;
-import java.util.Scanner;
+                            <img src="MatrixSums.jpg" alt="MatrixSums.java Codesnap" class="codesnap-img" loading="lazy">
+                            <div class="source-heading">SOURCE CODE // MatrixSums.java</div>
+                            <pre><code>import java.util.Scanner;
 
-public class RangeSumRecursion {
-
-    public static int addRangeOfNumbers(int start, int end) {
-        if (start &gt; end) {
-            return 0;
-        }
-        return start + addRangeOfNumbers(start + 1, end);
-    }
-
+public class MatrixSums {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        final int ROWS = 3;
+        final int COLS = 3;
+        int[][] matrix = new int[ROWS][COLS];
+        char tryAgain;
 
-        try {
-            System.out.print("Enter Start Number : ");
-            int start = scanner.nextInt();
-
-            System.out.print("Enter Ending Number: ");
-            int end = scanner.nextInt();
-
-            if (start &lt; 10 || start &gt; 99 || end &lt; 10 || end &gt; 99) {
-                throw new IllegalArgumentException("Only 2 digits numbers are allowed!!!");
+        do {
+            System.out.println("Input 9 elements:");
+            for (int i = 0; i &lt; ROWS; i++) {
+                for (int j = 0; j &lt; COLS; j++) {
+                    matrix[i][j] = scanner.nextInt();
+                }
             }
 
-            int sum = addRangeOfNumbers(start, end);
-            System.out.println("The sum of the numbers between " + start + " and " + end + " is: " + sum);
-        } catch (InputMismatchException e) {
-            System.out.println("Invalid input! Please enter valid integer numbers.");
-        } catch (IllegalArgumentException e) {
-            System.out.println(e.getMessage());
-        } finally {
-            scanner.close();
-        }
+            int[] rowSums = new int[ROWS];
+            int[] colSums = new int[COLS];
+            int diagSum1 = 0;
+            int diagSum2 = 0;
+
+            for (int i = 0; i &lt; ROWS; i++) {
+                for (int j = 0; j &lt; COLS; j++) {
+                    rowSums[i] += matrix[i][j];
+                    colSums[j] += matrix[i][j];
+                    if (i == j) {
+                        diagSum1 += matrix[i][j];
+                    }
+                    if (i + j == ROWS - 1) {
+                        diagSum2 += matrix[i][j];
+                    }
+                }
+            }
+
+            System.out.printf("%n%-16s%-6s%-6s%-6s%s%n%n", "", "", "", "", "Row Sum");
+            for (int i = 0; i &lt; ROWS; i++) {
+                System.out.printf("%-16s", "");
+                for (int j = 0; j &lt; COLS; j++) {
+                    System.out.printf("%-6d", matrix[i][j]);
+                }
+                System.out.printf("%d%n", rowSums[i]);
+            }
+
+            System.out.printf("%n%-16s", "Column sum:");
+            for (int j = 0; j &lt; COLS; j++) {
+                System.out.printf("%-6d", colSums[j]);
+            }
+            System.out.printf("%n%-16s%d%n", "Diagonal sum 1:", diagSum1);
+            System.out.printf("%-16s%d%n", "Diagonal Sum 2:", diagSum2);
+
+            System.out.print("Do you want to try another input? (y/n): ");
+            tryAgain = scanner.next().charAt(0);
+        } while (tryAgain == 'y' || tryAgain == 'Y');
+
+        System.out.println("Program ended.");
+        scanner.close();
     }
 }</code></pre>
                         </div>
                     </details>
                 </article>
 
-                <!-- 2. StudentGradeMan -->
                 <article class="project-card hud-corners">
                     <div class="project-top">
-                        <span class="panel-label">LOG-02 // METHODS &amp; SWITCH</span>
-                        <span class="project-badge verified">COMPILED</span>
+                        <span class="panel-label">MIDTERM TASK 02 // GRADES</span>
+                        <span class="project-badge">JAVA</span>
                     </div>
-
-                    <h3>StudentGradeMan.java</h3>
-                    <p class="project-desc">
-                        Collects student details and three subject grades, computes the
-                        average, and converts equivalents into Letter (<code>L</code>) or
-                        Numeric (<code>N</code>) scales with pass/fail remarks.
-                    </p>
-
-                    <div class="tech-tags">
-                        <span>JAVA</span>
-                        <span>METHODS</span>
-                        <span>SWITCH</span>
-                    </div>
-
+                    <h3>GradeManagement3D.java</h3>
+                    <p class="project-desc">Stores grades for two sections, three students per section, and three subjects using a 3D array. Calculates each student average and each section average.</p>
+                    <div class="tech-tags"><span>JAVA</span><span>GRADE MANAGEMENT</span></div>
                     <details class="code-drawer">
                         <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
                         <div class="drawer-body">
-                            <img src="StudentGradeMan.jpg" alt="StudentGradeMan.java codesnap" class="codesnap-img">
+                            <img src="GradeManagement3D.jpg" alt="GradeManagement3D.java Codesnap" class="codesnap-img" loading="lazy">
+                            <div class="source-heading">SOURCE CODE // GradeManagement3D.java</div>
+                            <pre><code>import java.util.Scanner;
+
+public class GradeManagement3D {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        final int SECTIONS = 2;
+        final int STUDENTS = 3;
+        final int SUBJECTS = 3;
+        String[] subjectNames = {"Java", "Database", "Networking"};
+
+        double[][][] grades = new double[SECTIONS][STUDENTS][SUBJECTS];
+
+        for (int sec = 0; sec &lt; SECTIONS; sec++) {
+            System.out.println("SECTION " + (sec + 1));
+            System.out.println("-----------------------");
+
+            double sectionTotal = 0.0;
+            int sectionGradeCount = 0;
+
+            for (int stu = 0; stu &lt; STUDENTS; stu++) {
+                System.out.println("Student " + (stu + 1));
+                double studentTotal = 0.0;
+
+                for (int sub = 0; sub &lt; SUBJECTS; sub++) {
+                    System.out.print(subjectNames[sub] + ": ");
+                    grades[sec][stu][sub] = scanner.nextDouble();
+                    studentTotal += grades[sec][stu][sub];
+                    sectionTotal += grades[sec][stu][sub];
+                    sectionGradeCount++;
+                }
+
+                double studentAverage = studentTotal / SUBJECTS;
+                System.out.printf("Student Average: %.2f%n", studentAverage);
+
+                if (stu &lt; STUDENTS - 1) {
+                    System.out.println();
+                }
+            }
+
+            double sectionAverage = sectionTotal / sectionGradeCount;
+            System.out.printf("Section Average: %.2f%n%n", sectionAverage);
+        }
+
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="project-card hud-corners">
+                    <div class="project-top">
+                        <span class="panel-label">MIDTERM TASK 03 // METHODS</span>
+                        <span class="project-badge">JAVA</span>
+                    </div>
+                    <h3>StudentGradeMan.java</h3>
+                    <p class="project-desc">Collects student details and three subject grades, calculates the average, and converts it into letter or numeric equivalents with remarks.</p>
+                    <div class="tech-tags"><span>JAVA</span><span>METHODS</span><span>SWITCH</span></div>
+                    <details class="code-drawer">
+                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <div class="drawer-body">
+                            <img src="StudentGradeMan.jpg" alt="StudentGradeMan.java Codesnap" class="codesnap-img" loading="lazy">
+                            <div class="source-heading">SOURCE CODE // StudentGradeMan.java</div>
                             <pre><code>import java.util.Scanner;
 
 public class StudentGradeMan {
@@ -403,4 +465,113 @@ public class StudentGradeMan {
         System.out.println("----------------------------------------");
 
         System.out.println("Enter Grades:");
-        double sum =
+        double sum = 0;
+        for (int i = 1; i &lt;= 3; i++) {
+            System.out.printf("Grade %-14d: ", i);
+            sum += scanner.nextDouble();
+        }
+        double average = sum / 3.0;
+        System.out.println("----------------------------------------");
+
+        System.out.print("Display Letter Grade or Numeric Grade[L|N]?");
+        char choice = scanner.next().charAt(0);
+        System.out.println();
+
+        studInfo(studentNumber, studentName, course, yearLevel);
+        String equiv = getEquiv(average, choice);
+
+        System.out.printf("Average is          : %.2f%n", average);
+        if (Character.toUpperCase(choice) == 'L') {
+            System.out.println("Letter Grade is     : " + equiv);
+        } else if (Character.toUpperCase(choice) == 'N') {
+            System.out.println("Numeric Grade is    : " + equiv);
+        } else {
+            System.out.println("Grade Equivalent    : " + equiv);
+        }
+
+        String remarks = (average &gt;= 75) ? "Passed" : "Failed";
+        System.out.println("Remarks             : " + remarks);
+        System.out.println("----------------------------------------");
+
+        scanner.close();
+    }
+}</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="project-card hud-corners">
+                    <div class="project-top">
+                        <span class="panel-label">MIDTERM TASK 04 // RECURSION</span>
+                        <span class="project-badge">JAVA</span>
+                    </div>
+                    <h3>RangeSumRecursion.java</h3>
+                    <p class="project-desc">Recursively adds the integers within a given range, with input validation and exception handling.</p>
+                    <div class="tech-tags"><span>JAVA</span><span>RECURSION</span><span>TRY-CATCH</span></div>
+                    <details class="code-drawer">
+                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <div class="drawer-body">
+                            <img src="RangeSumRecursion.jpg" alt="RangeSumRecursion.java Codesnap" class="codesnap-img" loading="lazy">
+                            <div class="source-heading">SOURCE CODE // RangeSumRecursion.java</div>
+                            <pre><code>import java.util.InputMismatchException;
+import java.util.Scanner;
+
+public class RangeSumRecursion {
+
+    public static int addRangeOfNumbers(int start, int end) {
+        if (start &gt; end) {
+            return 0;
+        }
+        return start + addRangeOfNumbers(start + 1, end);
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        try {
+            System.out.print("Enter Start Number : ");
+            int start = scanner.nextInt();
+
+            System.out.print("Enter Ending Number: ");
+            int end = scanner.nextInt();
+
+            if (start &lt; 10 || start &gt; 99 || end &lt; 10 || end &gt; 99) {
+                throw new IllegalArgumentException("Only 2 digits numbers are allowed!!!");
+            }
+
+            int sum = addRangeOfNumbers(start, end);
+            System.out.println("The sum of the numbers between " + start + " and " + end + " is: " + sum);
+        } catch (InputMismatchException e) {
+            System.out.println("Invalid input! Please enter valid integer numbers.");
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        } finally {
+            scanner.close();
+        }
+    }
+}</code></pre>
+                        </div>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT / FOOTER -->
+        <section id="contact" class="section">
+            <p class="eyebrow">05 / END OF PERSONNEL FILE</p>
+            <h2>CONTACT<span>.</span></h2>
+            <p class="section-description">Thanks for checking out my portfolio and development records.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-main">
+            <span>AG-001 // ADRIEL JAIRO C. GARCIA</span>
+            <span class="footer-interests">CYBERSECURITY / SYSTEMS / DEVELOPMENT</span>
+        </div>
+        <p class="copyright">© 2026 ADRIEL GARCIA. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+</body>
+</html>
