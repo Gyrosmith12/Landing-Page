@@ -1349,3 +1349,69 @@ body.lightbox-open { overflow:hidden; }
 @media(max-width:850px) { .telemetry-strip,.principles-grid { width:88%; } .telemetry-strip { grid-template-columns:repeat(2,1fr); } .telemetry-cell:nth-child(2) { border-right:0; } .telemetry-cell:nth-child(-n+2) { border-bottom:1px solid var(--border); } .principles-grid { grid-template-columns:1fr; } }
 @media(max-width:520px) { .telemetry-strip,.principles-grid { width:90%; } .telemetry-cell { padding:13px 12px; gap:9px; } .telemetry-cell strong { font-size:10px; } .lightbox-frame { padding:8px; } .lightbox-top,.lightbox-bottom { font-size:7px; } }
 @media(prefers-reduced-motion:reduce) { .micro-track i { animation:none; } .image-zoom .codesnap-img,.lightbox-frame,.project-card,.hero-panel,.principle-card { transition:none; } }
+
+/* =========================================
+   AG-001 / REZEL x EX-S SYSTEM DISPLAY
+========================================= */
+.hero-system-display {
+    position: relative;
+    padding: 13px 16px 10px;
+    overflow: hidden;
+    border-top: 1px solid rgba(128,213,232,.38);
+    border-bottom: 1px solid rgba(128,213,232,.25);
+    background: linear-gradient(105deg,rgba(57,127,134,.16),rgba(12,28,42,.82) 54%,rgba(42,78,112,.15));
+}
+.hero-system-display::before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.22; background-image:linear-gradient(rgba(128,213,232,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(128,213,232,.13) 1px,transparent 1px); background-size:18px 18px; mask-image:linear-gradient(90deg,transparent,#000 30%,#000); }
+.schematic-heading,.schematic-footer { position:relative; z-index:1; display:flex; justify-content:space-between; gap:10px; color:var(--blue-bright); font:8px 'IBM Plex Mono',monospace; letter-spacing:.12em; }
+.schematic-live { color:#9bd6b2; }
+.schematic-live i { display:inline-block; width:6px; height:6px; margin-right:5px; border-radius:50%; background:#9bd6b2; box-shadow:0 0 9px #9bd6b2; animation:systemBlink 1.2s steps(2,end) infinite; }
+.schematic-body { position:relative; z-index:1; display:grid; grid-template-columns:1fr 1.25fr 1fr; align-items:center; min-height:170px; }
+.mobile-suit-schematic { width:100%; max-height:178px; overflow:visible; filter:drop-shadow(0 0 8px rgba(128,213,232,.2)); }
+.schematic-rings { color:#80d5e8; opacity:.58; transform-origin:center; animation:schematicRotate 36s linear infinite; }
+.schematic-mecha { transform-origin:90px 103px; animation:mechaHover 4s ease-in-out infinite; }
+.schematic-scanline { animation:scanSweep 3.8s ease-in-out infinite; }
+.schematic-readout { display:flex; flex-direction:column; gap:4px; font-family:'IBM Plex Mono',monospace; }
+.schematic-readout small { color:var(--muted); font-size:7px; letter-spacing:.12em; }
+.schematic-readout strong { color:var(--armor-white); font-size:8px; line-height:1.4; }
+.schematic-readout.right { text-align:right; align-items:flex-end; }
+.schematic-bars { display:flex; gap:3px; margin-top:6px; }
+.schematic-bars i { display:block; width:12px; height:4px; background:#397f86; animation:barFlicker 1.6s ease-in-out infinite alternate; }
+.schematic-bars i:nth-child(2n) { background:#80d5e8; animation-delay:.3s; }
+.schematic-bars i:nth-child(3n) { background:#d94b55; animation-delay:.6s; }
+.schematic-footer { padding-top:8px; border-top:1px solid rgba(128,213,232,.15); color:var(--muted); font-size:7px; }
+@keyframes systemBlink { 50% { opacity:.25; } }
+@keyframes schematicRotate { to { transform:rotate(360deg); } }
+@keyframes mechaHover { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-4px); } }
+@keyframes scanSweep { 0%,100% { transform:translateY(-28px); opacity:0; } 15%,80% { opacity:.8; } 50% { transform:translateY(75px); } }
+@keyframes barFlicker { from { transform:scaleX(.45); transform-origin:right; opacity:.55; } to { transform:scaleX(1); transform-origin:left; opacity:1; } }
+
+/* Full-viewport screenshot inspector: fit to screen width, scroll vertically, zoom on demand. */
+.image-lightbox { padding:0; display:block; overflow:hidden; }
+.lightbox-frame { width:100vw; height:100vh; height:100dvh; max-height:none; padding:12px clamp(10px,2vw,28px); display:flex; flex-direction:column; gap:9px; border:0; border-top:2px solid var(--blue-bright); background:linear-gradient(145deg,#152a39,#08131e); box-shadow:none; transform:translateY(10px); }
+.image-lightbox.active .lightbox-frame { transform:translateY(0); }
+.lightbox-top { flex:0 0 auto; padding:0 0 5px; }
+.lightbox-tools { flex:0 0 auto; display:flex; justify-content:space-between; align-items:center; gap:12px; padding:8px 10px; border:1px solid rgba(128,213,232,.24); background:rgba(5,15,24,.9); }
+.viewer-status { color:var(--muted); font:9px 'IBM Plex Mono',monospace; letter-spacing:.1em; }
+.viewer-status b { color:var(--blue-bright); font-weight:600; }
+.viewer-buttons { display:flex; gap:6px; }
+.viewer-buttons button { min-width:38px; min-height:32px; padding:5px 10px; color:var(--armor-white); border:1px solid rgba(128,213,232,.35); background:rgba(57,127,134,.18); font:10px 'IBM Plex Mono',monospace; cursor:pointer; transition:background .2s,border-color .2s; }
+.viewer-buttons button:hover,.viewer-buttons button:focus-visible { outline:none; border-color:var(--blue-bright); background:rgba(128,213,232,.2); }
+#zoomFit { min-width:78px; }
+.lightbox-viewport { flex:1 1 auto; min-height:0; width:100%; overflow:auto; overscroll-behavior:contain; border:1px solid rgba(128,213,232,.22); background:#03080d; scrollbar-color:#397f86 #101c27; scrollbar-width:thin; }
+.lightbox-viewport img { display:block; width:100%; max-width:none; max-height:none; height:auto; margin:0 auto; object-fit:initial; border:0; background:#03080d; }
+.lightbox-bottom { flex:0 0 auto; padding:2px 0 0; }
+body.lightbox-open { overflow:hidden; }
+@media(max-width:620px) {
+  .schematic-body { min-height:145px; grid-template-columns:.85fr 1.3fr .85fr; }
+  .schematic-readout small { font-size:6px; }
+  .schematic-readout strong { font-size:7px; }
+  .hero-system-display { padding-inline:10px; }
+  .lightbox-frame { padding:8px 6px; gap:7px; }
+  .lightbox-tools { align-items:flex-start; flex-direction:column; }
+  .viewer-buttons { width:100%; }
+  .viewer-buttons button { flex:1; padding-inline:5px; }
+  .lightbox-top,.lightbox-bottom { font-size:7px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .schematic-live i,.schematic-rings,.schematic-mecha,.schematic-scanline,.schematic-bars i { animation:none !important; }
+}
