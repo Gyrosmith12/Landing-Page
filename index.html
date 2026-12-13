@@ -1,15 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adriel Jairo C. Garcia - IT Student and aspiring cybersecurity professional.">
+    <title>Adriel Garcia | AG-001 Portfolio</title>
 
-    <meta name="description"
-        content="Adriel Jairo C. Garcia - IT student specializing in Mobile Development, with interests in cybersecurity and computer systems.">
-
-    <title>AG-001 | Adriel Jairo C. Garcia</title>
+    <!-- Preconnect for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -18,454 +18,389 @@
 
     <!-- NAVIGATION -->
     <header class="navbar">
+        <a href="#" class="logo" aria-label="AG-001 Home">AG<span>.</span></a>
 
-        <a href="#home" class="logo">AG<span>-001</span></a>
-
-        <nav>
-            <a href="#about">PROFILE</a>
+        <nav aria-label="Primary Navigation">
+            <a href="#about">ABOUT</a>
             <a href="#education">EDUCATION</a>
-            <a href="#skills">EQUIPMENT</a>
-            <a href="#development">RECORDS</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#development">DEVELOPMENT</a>
             <a href="#contact">CONTACT</a>
         </nav>
 
-        <div class="system-status">
-            <span class="status-dot"></span>
+        <div class="system-status" aria-label="System Status: Online">
+            <span class="status-dot" aria-hidden="true"></span>
             SYSTEM ONLINE
         </div>
-
     </header>
-
 
     <main>
 
-        <!-- HERO / IDENTIFICATION -->
-        <section class="hero" id="home">
+        <!-- HERO -->
+        <section class="hero">
 
-            <div class="hero-content">
-
-                <p class="eyebrow">
-                    PERSONNEL DATABASE / AG-001
-                </p>
+            <div class="hero-info">
+                <p class="eyebrow">PERSONNEL FILE / AG-001</p>
 
                 <h1>
                     ADRIEL JAIRO<br>
                     C. GARCIA<span>.</span>
                 </h1>
 
-                <h2>
-                    IT STUDENT / ASPIRING CYBERSECURITY PROFESSIONAL
-                </h2>
+                <h2>IT STUDENT / ASPIRING CYBERSECURITY PROFESSIONAL</h2>
 
                 <p class="description">
-                    A practical and analytical individual with a strong
-                    interest in technology, computer systems, and
-                    cybersecurity. Always curious about how things work,
-                    I enjoy learning, experimenting, and finding efficient
-                    solutions to problems.
+                    An Information Technology student interested in
+                    cybersecurity, computer systems, and software development.
+                    Always curious about how technology works and how it can
+                    be improved.
                 </p>
 
                 <div class="hero-buttons">
-
                     <a href="#development" class="button primary">
-                        VIEW DEVELOPMENT LOG
+                        VIEW DEVELOPMENT LOG ↗
                     </a>
 
-                    <a href="#contact" class="button secondary">
-                        ESTABLISH CONTACT
+                    <a href="#about" class="button secondary">
+                        ABOUT ME
                     </a>
-
                 </div>
-
             </div>
 
-
-            <!-- PERSONNEL INFORMATION PANEL -->
-            <div class="hero-panel">
+            <!-- TECHNICAL RECORD PANEL -->
+            <aside class="hero-panel hud-corners" aria-label="Technical Record Summary">
 
                 <div class="panel-header">
-                    <span>PERSONNEL IDENTIFICATION</span>
-                    <span>AG-001</span>
+                    <span>TECHNICAL RECORD</span>
+                    <span>001 / AG</span>
                 </div>
 
                 <div class="panel-content">
 
-                    <p class="panel-label">NAME</p>
-                    <h3>ADRIEL J. GARCIA</h3>
+                    <div class="record-item">
+                        <p class="panel-label">PERSONNEL IDENTIFICATION</p>
+                        <h3>ADRIEL J. GARCIA</h3>
+                    </div>
 
                     <div class="panel-divider"></div>
 
-                    <p class="panel-label">CURRENT DESIGNATION</p>
-                    <h3>IT STUDENT</h3>
+                    <div class="record-item">
+                        <p class="panel-label">CURRENT DESIGNATION</p>
+                        <h3>IT STUDENT</h3>
+                    </div>
 
                     <div class="panel-divider"></div>
 
-                    <p class="panel-label">AREA OF INTEREST</p>
-                    <h3>CYBERSECURITY</h3>
+                    <div class="record-item">
+                        <p class="panel-label">PRIMARY INTEREST</p>
+                        <h3>CYBERSECURITY</h3>
+                    </div>
 
                     <div class="panel-divider"></div>
 
-                    <p class="panel-label">LONG-TERM OBJECTIVE</p>
-                    <h3>CLOUD SECURITY</h3>
+                    <div class="record-item">
+                        <p class="panel-label">FUTURE SPECIALIZATION</p>
+                        <h3>CLOUD SECURITY</h3>
+                    </div>
 
                 </div>
 
                 <div class="panel-footer">
-                    <span>STATUS: ACTIVE</span>
-                    <span>AG-001</span>
+                    <span>PERSONNEL STATUS: ACTIVE</span>
+                    <span class="clearance-tag">LVL-01</span>
                 </div>
 
+            </aside>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+
+            <p class="eyebrow">01 / PERSONNEL INFORMATION</p>
+            <h2>ABOUT ME<span>.</span></h2>
+
+            <div class="section-description">
+                <p>
+                    I'm an Information Technology student who enjoys learning
+                    how technology works, from computer hardware and operating
+                    systems to software and cybersecurity.
+                </p>
+                <p>
+                    I consider myself practical, analytical, and curious.
+                    I enjoy troubleshooting problems, researching technical
+                    topics, and understanding the systems behind the devices
+                    and applications we use every day.
+                </p>
+                <p>
+                    My long-term goal is to become a skilled cybersecurity
+                    professional and continue developing my knowledge through
+                    hands-on experience and professional certifications.
+                </p>
             </div>
 
         </section>
-
-
-        <!-- ABOUT ME -->
-        <section class="section" id="about">
-
-            <p class="eyebrow">01 / PERSONNEL PROFILE</p>
-
-            <h2>ABOUT <span>ME</span></h2>
-
-            <p class="section-description">
-
-                I'm an Information Technology student at National
-                University of Clark, specializing in Mobile Development.
-
-                <br><br>
-
-                I'm a practical and analytical person who enjoys
-                learning new things, solving problems, and finding
-                efficient ways to approach challenges.
-
-                <br><br>
-
-                My interest in technology comes from curiosity.
-                Rather than simply accepting how things work, I enjoy
-                exploring the systems behind them, whether it's
-                computer hardware, software, or the technologies
-                we use every day.
-
-                <br><br>
-
-                I'm currently developing my programming and technical
-                skills while working toward a future in cybersecurity.
-                My long-term goal is to become a capable cybersecurity
-                professional, earn industry certifications, and
-                pursue opportunities internationally.
-
-            </p>
-
-        </section>
-
 
         <!-- EDUCATION -->
-        <section class="section" id="education">
+        <section id="education" class="section">
 
             <p class="eyebrow">02 / ACADEMIC RECORD</p>
+            <h2>EDUCATION<span>.</span></h2>
 
-            <h2>EDUCATION <span>HISTORY</span></h2>
+            <div class="education-card">
+
+                <p class="panel-label">CURRENT INSTITUTION</p>
+
+                <h3>NATIONAL UNIVERSITY OF CLARK</h3>
+
+                <p class="education-detail">
+                    Bachelor of Science in Information Technology
+                </p>
+
+                <div class="education-meta">
+                    <span>YEAR LEVEL: FIRST YEAR</span>
+                    <span>SPECIALIZATION: MOBILE DEVELOPMENT</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+
+            <p class="eyebrow">03 / TECHNICAL EQUIPMENT</p>
+            <h2>SKILLS & TOOLS<span>.</span></h2>
 
             <div class="skill-grid">
 
-                <div class="skill-card">
-
-                    <p class="panel-label">CURRENT ENROLLMENT / 001</p>
-
-                    <h3>NATIONAL UNIVERSITY OF CLARK</h3>
-
+                <article class="skill-card">
+                    <p class="panel-label">PROGRAMMING</p>
+                    <h3>Java</h3>
                     <p>
-                        Bachelor-level undergraduate studies
-                        in Information Technology.
+                        Developing programming fundamentals through
+                        conditions, loops, arrays, and methods.
                     </p>
+                </article>
 
-                    <br>
-
-                    <p class="panel-label">YEAR LEVEL</p>
-                    <h3>FIRST YEAR COLLEGE</h3>
-
-                </div>
-
-                <div class="skill-card">
-
-                    <p class="panel-label">PROGRAM SPECIALIZATION / 002</p>
-
-                    <h3>MOBILE DEVELOPMENT</h3>
-
+                <article class="skill-card">
+                    <p class="panel-label">COMPUTER SYSTEMS</p>
+                    <h3>PC Hardware</h3>
                     <p>
-                        Studying Information Technology with a
-                        specialization in Mobile Development while
-                        exploring broader areas of computing and
-                        cybersecurity.
+                        Experience with PC assembly, upgrades,
+                        maintenance, and troubleshooting.
                     </p>
+                </article>
 
-                </div>
+                <article class="skill-card">
+                    <p class="panel-label">OPERATING SYSTEMS</p>
+                    <h3>Windows</h3>
+                    <p>
+                        Exploring Windows configuration, system
+                        maintenance, and security troubleshooting.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <p class="panel-label">DEVELOPMENT ENVIRONMENT</p>
+                    <h3>VS Code</h3>
+                    <p>
+                        Code editing and development environment.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <p class="panel-label">ELECTRONICS</p>
+                    <h3>Arduino IDE</h3>
+                    <p>
+                        Exploring electronics and microcontroller
+                        programming.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <p class="panel-label">SIMULATION</p>
+                    <h3>Tinkercad</h3>
+                    <p>
+                        Digital circuit design and simulation.
+                    </p>
+                </article>
 
             </div>
 
         </section>
 
+        <!-- DEVELOPMENT LOG -->
+        <section id="development" class="section">
 
-        <!-- TECHNICAL SKILLS -->
-        <section class="section" id="skills">
-
-            <p class="eyebrow">03 / SYSTEM CONFIGURATION</p>
-
-            <h2>TECHNICAL <span>CAPABILITIES</span></h2>
+            <p class="eyebrow">04 / DEVELOPMENT RECORD</p>
+            <h2>LEARNING & PROJECTS<span>.</span></h2>
 
             <p class="section-description">
-                My current technical experience, tools, and areas
-                of development.
+                Java programs, algorithm exercises, and multi-dimensional array
+                utilities built during coursework and hands-on practice.
             </p>
 
-            <br><br>
+            <div class="projects-grid">
 
-            <div class="skill-grid">
+                <!-- 1. RangeSumRecursion -->
+                <article class="project-card hud-corners">
+                    <div class="project-top">
+                        <span class="panel-label">LOG-01 // RECURSION &amp; VALIDATION</span>
+                        <span class="project-badge verified">COMPILED</span>
+                    </div>
 
-                <div class="skill-card">
-
-                    <p class="panel-label">PROGRAMMING / 001</p>
-
-                    <h3>JAVA</h3>
-
-                    <p>
-                        Familiar with programming fundamentals,
-                        including conditional statements, loops,
-                        arrays, and methods. Currently developing
-                        my logical thinking and problem-solving
-                        through programming.
+                    <h3>RangeSumRecursion.java</h3>
+                    <p class="project-desc">
+                        Recursively sums integers across a two-digit range with input
+                        validation (<code>10–99</code>) and exception handling for
+                        non-integer and out-of-range inputs.
                     </p>
 
-                </div>
+                    <div class="tech-tags">
+                        <span>JAVA</span>
+                        <span>RECURSION</span>
+                        <span>TRY-CATCH</span>
+                    </div>
 
+                    <details class="code-drawer">
+                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <div class="drawer-body">
+                            <img src="RangeSumRecursion.jpg" alt="RangeSumRecursion.java codesnap" class="codesnap-img">
+                            <pre><code>import java.util.InputMismatchException;
+import java.util.Scanner;
 
-                <div class="skill-card">
+public class RangeSumRecursion {
 
-                    <p class="panel-label">COMPUTER SYSTEMS / 002</p>
+    public static int addRangeOfNumbers(int start, int end) {
+        if (start &gt; end) {
+            return 0;
+        }
+        return start + addRangeOfNumbers(start + 1, end);
+    }
 
-                    <h3>PC HARDWARE</h3>
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
-                    <p>
-                        Hands-on experience building, upgrading,
-                        maintaining, and troubleshooting desktop
-                        computers and their components.
+        try {
+            System.out.print("Enter Start Number : ");
+            int start = scanner.nextInt();
+
+            System.out.print("Enter Ending Number: ");
+            int end = scanner.nextInt();
+
+            if (start &lt; 10 || start &gt; 99 || end &lt; 10 || end &gt; 99) {
+                throw new IllegalArgumentException("Only 2 digits numbers are allowed!!!");
+            }
+
+            int sum = addRangeOfNumbers(start, end);
+            System.out.println("The sum of the numbers between " + start + " and " + end + " is: " + sum);
+        } catch (InputMismatchException e) {
+            System.out.println("Invalid input! Please enter valid integer numbers.");
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        } finally {
+            scanner.close();
+        }
+    }
+}</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <!-- 2. StudentGradeMan -->
+                <article class="project-card hud-corners">
+                    <div class="project-top">
+                        <span class="panel-label">LOG-02 // METHODS &amp; SWITCH</span>
+                        <span class="project-badge verified">COMPILED</span>
+                    </div>
+
+                    <h3>StudentGradeMan.java</h3>
+                    <p class="project-desc">
+                        Collects student details and three subject grades, computes the
+                        average, and converts equivalents into Letter (<code>L</code>) or
+                        Numeric (<code>N</code>) scales with pass/fail remarks.
                     </p>
 
-                </div>
-
-
-                <div class="skill-card">
-
-                    <p class="panel-label">SYSTEM SECURITY / 003</p>
-
-                    <h3>WINDOWS SECURITY</h3>
-
-                    <p>
-                        Experience troubleshooting Windows-related
-                        issues and exploring built-in security
-                        features and system settings.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <p class="panel-label">DEVELOPMENT TOOLS / 004</p>
-
-                    <h3>VISUAL STUDIO CODE</h3>
-
-                    <p>
-                        Using VS Code as a development environment
-                        for programming practice and technical
-                        exploration.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <p class="panel-label">ELECTRONICS / 005</p>
-
-                    <h3>ARDUINO IDE</h3>
-
-                    <p>
-                        Familiar with basic electronics and
-                        microcontroller programming through
-                        Arduino-related activities.
-                    </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <p class="panel-label">CIRCUIT SIMULATION / 006</p>
-
-                    <h3>TINKERCAD</h3>
-
-                    <p>
-                        Experience using circuit simulations
-                        to explore basic electronics and
-                        hardware concepts.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- LEARNING AND DEVELOPMENT -->
-        <section class="section" id="development">
-
-            <p class="eyebrow">04 / DEVELOPMENT RECORDS</p>
-
-            <h2>LEARNING <span>LOG</span></h2>
-
-            <p class="section-description">
-                A record of the areas I'm currently exploring
-                and the technical knowledge I'm working to develop.
-            </p>
-
-            <br><br>
-
-            <div class="project-placeholder">
-
-                <p class="panel-label">CURRENT LEARNING TRACK / 001</p>
-
-                <h3>CYBERSECURITY FUNDAMENTALS</h3>
-
-                <p>
-                    Developing an understanding of computer security,
-                    system protection, and the fundamentals of
-                    keeping digital environments secure.
-                </p>
-
-            </div>
-
-            <br>
-
-            <div class="project-placeholder">
-
-                <p class="panel-label">CURRENT LEARNING TRACK / 002</p>
-
-                <h3>COMPUTER SYSTEMS AND HARDWARE</h3>
-
-                <p>
-                    Expanding my knowledge of computer architecture,
-                    hardware components, operating systems, and
-                    how different technologies work together.
-                </p>
-
-            </div>
-
-            <br>
-
-            <div class="project-placeholder">
-
-                <p class="panel-label">CURRENT LEARNING TRACK / 003</p>
-
-                <h3>PROGRAMMING AND DEVELOPMENT</h3>
-
-                <p>
-                    Strengthening my programming fundamentals
-                    through Java and continuing my academic
-                    development in Information Technology.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- CAREER OBJECTIVE -->
-        <section class="section" id="objectives">
-
-            <p class="eyebrow">05 / MISSION OBJECTIVE</p>
-
-            <h2>FUTURE <span>DIRECTION</span></h2>
-
-            <p class="section-description">
-
-                My goal is to build a strong foundation in
-                Information Technology and gradually specialize
-                in cybersecurity.
-
-                <br><br>
-
-                I plan to expand my technical knowledge, pursue
-                relevant industry certifications, and gain
-                practical experience along the way.
-
-                <br><br>
-
-                Eventually, I hope to work as a cybersecurity
-                professional in an international environment,
-                continuously learning and contributing to the
-                protection of digital systems.
-
-            </p>
-
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="section" id="contact">
-
-            <p class="eyebrow">06 / COMMUNICATIONS</p>
-
-            <h2>ESTABLISH <span>CONTACT</span></h2>
-
-            <p class="section-description">
-
-                Interested in my technical journey or want to
-                see what I'm working on? You can find my
-                development progress and repositories on GitHub.
-
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="https://github.com/Gyrosmith12"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="button primary">
-
-                    ACCESS GITHUB
-
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- PERSONAL INTERESTS / FOOTER -->
-    <footer>
-
-        <div>
-            <p>AG-001 / PERSONNEL DATABASE</p>
-            <p>AD RIEL JAIRO C. GARCIA</p>
-        </div>
-
-        <div>
-            <p>PERSONAL INTERESTS</p>
-            <p>
-                GUITAR / METAL MUSIC / GAMING / GUNPLA / TECHNOLOGY
-            </p>
-        </div>
-
-        <div>
-            <p>UNIVERSAL CENTURY INSPIRED INTERFACE</p>
-            <p>© 2026 AG-001</p>
-        </div>
-
-    </footer>
-
-</body>
-</html>
+                    <div class="tech-tags">
+                        <span>JAVA</span>
+                        <span>METHODS</span>
+                        <span>SWITCH</span>
+                    </div>
+
+                    <details class="code-drawer">
+                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <div class="drawer-body">
+                            <img src="StudentGradeMan.jpg" alt="StudentGradeMan.java codesnap" class="codesnap-img">
+                            <pre><code>import java.util.Scanner;
+
+public class StudentGradeMan {
+
+    public static void studInfo(String studentNumber, String studentName, String course, String yearLevel) {
+        System.out.println("----------------------------------------");
+        System.out.println("Student Details: " + studentNumber + " " + course + " " + yearLevel);
+        System.out.println("Full Name:" + studentName);
+        System.out.println("----------------------------------------");
+    }
+
+    public static String getEquiv(double average, char choice) {
+        char mode = Character.toUpperCase(choice);
+        String result = "";
+
+        switch (mode) {
+            case 'L':
+                if (average &gt;= 90 &amp;&amp; average &lt;= 100) {
+                    result = "A";
+                } else if (average &gt;= 83 &amp;&amp; average &lt; 90) {
+                    result = "B";
+                } else if (average &gt;= 75 &amp;&amp; average &lt; 83) {
+                    result = "C";
+                } else if (average &gt;= 60 &amp;&amp; average &lt; 75) {
+                    result = "D";
+                } else {
+                    result = "F";
+                }
+                break;
+
+            case 'N':
+                if (average &gt;= 96 &amp;&amp; average &lt;= 100) {
+                    result = "4.00";
+                } else if (average &gt;= 90 &amp;&amp; average &lt; 96) {
+                    result = "3.50";
+                } else if (average &gt;= 84 &amp;&amp; average &lt; 90) {
+                    result = "3.00";
+                } else if (average &gt;= 77 &amp;&amp; average &lt; 84) {
+                    result = "2.50";
+                } else if (average &gt;= 70 &amp;&amp; average &lt; 77) {
+                    result = "2.00";
+                } else {
+                    result = "1.00";
+                }
+                break;
+
+            default:
+                result = "Invalid";
+                break;
+        }
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("----------------------------------------");
+        System.out.println("Sample Output:");
+        System.out.println("----------------------------------------");
+        System.out.print("Student Number      :");
+        String studentNumber = scanner.nextLine();
+        System.out.print("Student Name        :");
+        String studentName = scanner.nextLine();
+        System.out.print("Course              :");
+        String course = scanner.nextLine();
+        System.out.print("Year Level          :");
+        String yearLevel = scanner.nextLine();
+        System.out.println("----------------------------------------");
+
+        System.out.println("Enter Grades:");
+        double sum =
