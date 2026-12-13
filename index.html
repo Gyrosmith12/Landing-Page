@@ -121,6 +121,14 @@
 
         </section>
 
+        <!-- SYSTEM TELEMETRY STRIP -->
+        <section class="telemetry-strip" aria-label="Portfolio system telemetry">
+            <div class="telemetry-cell"><span class="telemetry-icon">◈</span><div><small>ACTIVE RECORDS</small><strong data-count="04">04</strong></div></div>
+            <div class="telemetry-cell"><span class="telemetry-icon">⌘</span><div><small>PRIMARY LANGUAGE</small><strong>JAVA</strong></div></div>
+            <div class="telemetry-cell"><span class="telemetry-icon">▤</span><div><small>ACADEMIC STATUS</small><strong>YEAR 01</strong></div></div>
+            <div class="telemetry-cell"><span class="telemetry-icon">◎</span><div><small>MISSION DIRECTIVE</small><strong>LEARN / BUILD / SECURE</strong></div></div>
+        </section>
+
         <!-- ABOUT -->
         <section id="about" class="section">
 
@@ -147,6 +155,13 @@
             </div>
 
         </section>
+
+        <!-- OPERATING PRINCIPLES -->
+        <div class="principles-grid" aria-label="Operating principles">
+            <article class="principle-card reveal-on-scroll"><span class="object-number">01</span><div class="object-symbol">⌬</div><p class="panel-label">CORE DIRECTIVE</p><h3>UNDERSTAND</h3><p>Learn how systems work before trying to improve them.</p><div class="micro-track"><i></i></div></article>
+            <article class="principle-card reveal-on-scroll"><span class="object-number">02</span><div class="object-symbol">⟲</div><p class="panel-label">FIELD METHOD</p><h3>EXPERIMENT</h3><p>Build, test, troubleshoot, and learn through practice.</p><div class="micro-track"><i></i></div></article>
+            <article class="principle-card reveal-on-scroll"><span class="object-number">03</span><div class="object-symbol">⬡</div><p class="panel-label">LONG-TERM GOAL</p><h3>SECURE</h3><p>Develop the skills to protect systems and digital environments.</p><div class="micro-track"><i></i></div></article>
+        </div>
 
         <!-- EDUCATION -->
         <section id="education" class="section">
@@ -259,7 +274,7 @@
                     </div>
                     <div class="project-preview">
                         <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 01</span></div>
-                        <img src="MatrixSums.png" alt="MatrixSums.java Codesnap" class="codesnap-img" loading="lazy">
+                        <button class="image-zoom" type="button" aria-label="Enlarge MatrixSums screenshot" data-image="MatrixSums.png" data-caption="MATRIX SUMS // VISUAL RECORD 01"><img src="MatrixSums.png" alt="MatrixSums.java Codesnap" class="codesnap-img" loading="lazy"><span class="zoom-hint">＋ CLICK TO INSPECT</span></button>
                     </div>
                     <h3>MatrixSums.java</h3>
                     <p class="project-desc">Accepts nine integers in a 3×3 matrix, then calculates every row sum, column sum, and both diagonal sums. It can repeat the process for another input.</p>
@@ -340,7 +355,7 @@ public class MatrixSums {
                     </div>
                     <div class="project-preview">
                         <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 02</span></div>
-                        <img src="GradeManagement3D.png" alt="GradeManagement3D.java Codesnap" class="codesnap-img" loading="lazy">
+                        <button class="image-zoom" type="button" aria-label="Enlarge GradeManagement3D screenshot" data-image="GradeManagement3D.png" data-caption="GRADE MANAGEMENT // VISUAL RECORD 02"><img src="GradeManagement3D.png" alt="GradeManagement3D.java Codesnap" class="codesnap-img" loading="lazy"><span class="zoom-hint">＋ CLICK TO INSPECT</span></button>
                     </div>
                     <h3>GradeManagement3D.java</h3>
                     <p class="project-desc">Stores grades for two sections, three students per section, and three subjects using a 3D array. Calculates each student average and each section average.</p>
@@ -408,7 +423,7 @@ public class GradeManagement3D {
                     </div>
                     <div class="project-preview">
                         <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 03</span></div>
-                        <img src="StudentGradeMan.png" alt="StudentGradeMan.java Codesnap" class="codesnap-img" loading="lazy">
+                        <button class="image-zoom" type="button" aria-label="Enlarge StudentGradeMan screenshot" data-image="StudentGradeMan.png" data-caption="STUDENT GRADE MANAGER // VISUAL RECORD 03"><img src="StudentGradeMan.png" alt="StudentGradeMan.java Codesnap" class="codesnap-img" loading="lazy"><span class="zoom-hint">＋ CLICK TO INSPECT</span></button>
                     </div>
                     <h3>StudentGradeMan.java</h3>
                     <p class="project-desc">Collects student details and three subject grades, calculates the average, and converts it into letter or numeric equivalents with remarks.</p>
@@ -531,7 +546,7 @@ public class StudentGradeMan {
                     </div>
                     <div class="project-preview">
                         <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 04</span></div>
-                        <img src="RangeSumRecursion.png" alt="RangeSumRecursion.java Codesnap" class="codesnap-img" loading="lazy">
+                        <button class="image-zoom" type="button" aria-label="Enlarge RangeSumRecursion screenshot" data-image="RangeSumRecursion.png" data-caption="RANGE SUM RECURSION // VISUAL RECORD 04"><img src="RangeSumRecursion.png" alt="RangeSumRecursion.java Codesnap" class="codesnap-img" loading="lazy"><span class="zoom-hint">＋ CLICK TO INSPECT</span></button>
                     </div>
                     <h3>RangeSumRecursion.java</h3>
                     <p class="project-desc">Recursively adds the integers within a given range, with input validation and exception handling.</p>
@@ -593,6 +608,16 @@ public class RangeSumRecursion {
 
     </main>
 
+    <!-- IMAGE INSPECTION LIGHTBOX -->
+    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" aria-hidden="true">
+        <div class="lightbox-backdrop" data-close-lightbox></div>
+        <div class="lightbox-frame">
+            <div class="lightbox-top"><span id="lightboxCaption">VISUAL RECORD</span><button type="button" class="lightbox-close" aria-label="Close image preview" data-close-lightbox>×</button></div>
+            <img id="lightboxImage" src="" alt="Expanded project screenshot">
+            <div class="lightbox-bottom"><span>AG-001 // IMAGE INSPECTION MODE</span><span>ESC TO CLOSE</span></div>
+        </div>
+    </div>
+
     <footer>
         <div class="footer-main">
             <span>AG-001 // ADRIEL JAIRO C. GARCIA</span>
@@ -612,8 +637,8 @@ public class RangeSumRecursion {
     window.addEventListener('scroll', updateProgress, { passive: true });
     updateProgress();
 
-    // Reveal sections and project records as they enter the viewport.
-    const revealTargets = document.querySelectorAll('.section, .project-card, .skill-card, .education-card');
+    // Scroll-triggered entrances with a subtle stagger.
+    const revealTargets = document.querySelectorAll('.section, .project-card, .skill-card, .education-card, .principle-card, .telemetry-cell');
     if ('IntersectionObserver' in window && !reduceMotion) {
         const observer = new IntersectionObserver((entries, obs) => {
             entries.forEach((entry) => {
@@ -623,24 +648,64 @@ public class RangeSumRecursion {
                 }
             });
         }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
-        revealTargets.forEach((el) => {
+        revealTargets.forEach((el, i) => {
             el.classList.add('reveal-on-scroll');
+            el.style.setProperty('--reveal-delay', `${(i % 4) * 85}ms`);
             observer.observe(el);
         });
-    } else {
-        revealTargets.forEach(el => el.classList.add('is-visible'));
-    }
+    } else revealTargets.forEach(el => el.classList.add('is-visible'));
 
-    // Keep the project archive tidy: only one source drawer open at a time.
-    document.querySelectorAll('.code-drawer').forEach((drawer) => {
-        drawer.addEventListener('toggle', () => {
-            if (drawer.open) {
-                document.querySelectorAll('.code-drawer[open]').forEach((other) => {
-                    if (other !== drawer) other.open = false;
-                });
-            }
+    // Project screenshots open in a full-screen inspection view.
+    const lightbox = document.getElementById('imageLightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    let previousFocus = null;
+    const closeLightbox = () => {
+        lightbox.classList.remove('active');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('lightbox-open');
+        lightboxImage.src = '';
+        if (previousFocus) previousFocus.focus();
+    };
+    document.querySelectorAll('.image-zoom').forEach(button => {
+        button.addEventListener('click', () => {
+            previousFocus = button;
+            lightboxImage.src = button.dataset.image;
+            lightboxCaption.textContent = button.dataset.caption || 'VISUAL RECORD';
+            lightbox.classList.add('active');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('lightbox-open');
+            lightbox.querySelector('.lightbox-close').focus();
         });
     });
+    lightbox.querySelectorAll('[data-close-lightbox]').forEach(el => el.addEventListener('click', closeLightbox));
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
+    });
+
+    // Keep only one source drawer expanded at a time.
+    document.querySelectorAll('.code-drawer').forEach(drawer => {
+        drawer.addEventListener('toggle', () => {
+            if (drawer.open) document.querySelectorAll('.code-drawer[open]').forEach(other => { if (other !== drawer) other.open = false; });
+        });
+    });
+
+    // Gentle pointer parallax on larger screens; disabled for reduced motion/touch.
+    if (!reduceMotion && window.matchMedia('(pointer:fine)').matches) {
+        document.querySelectorAll('.hero-panel, .principle-card, .project-card').forEach(card => {
+            card.addEventListener('pointermove', e => {
+                const r = card.getBoundingClientRect();
+                const x = (e.clientX - r.left) / r.width - .5;
+                const y = (e.clientY - r.top) / r.height - .5;
+                card.style.setProperty('--tilt-x', `${-y * 2.2}deg`);
+                card.style.setProperty('--tilt-y', `${x * 2.2}deg`);
+            });
+            card.addEventListener('pointerleave', () => {
+                card.style.setProperty('--tilt-x', '0deg');
+                card.style.setProperty('--tilt-y', '0deg');
+            });
+        });
+    }
 })();
 </script>
 </body>
