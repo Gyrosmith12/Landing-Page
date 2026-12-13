@@ -15,6 +15,13 @@
 </head>
 
 <body>
+    <div class="boot-screen" aria-hidden="true">
+        <div class="boot-emblem">AG<span>◆</span>001</div>
+        <div class="boot-track"><span></span></div>
+        <p>PERSONNEL SYSTEM INITIALIZING</p>
+        <small>UNIVERSAL CENTURY // TECHNICAL RECORD</small>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
     <!-- NAVIGATION -->
     <header class="navbar">
@@ -239,19 +246,28 @@
                 Each record includes a Codesnap image and the complete Java source code.
             </p>
 
+            <div class="project-legend">
+                <span><i class="legend-dot green"></i> ARCHIVED COURSEWORK</span>
+                <span><i class="legend-dot amber"></i> JAVA / ACADEMIC RECORD</span>
+                <span>4 RECORDS FOUND</span>
+            </div>
             <div class="projects-grid">
                 <article class="project-card hud-corners">
                     <div class="project-top">
                         <span class="panel-label">MIDTERM TASK 01 // ARRAYS</span>
                         <span class="project-badge">JAVA</span>
                     </div>
+                    <div class="project-preview">
+                        <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 01</span></div>
+                        <img src="MatrixSums.png" alt="MatrixSums.java Codesnap" class="codesnap-img" loading="lazy">
+                    </div>
                     <h3>MatrixSums.java</h3>
                     <p class="project-desc">Accepts nine integers in a 3×3 matrix, then calculates every row sum, column sum, and both diagonal sums. It can repeat the process for another input.</p>
                     <div class="tech-tags"><span>JAVA</span><span>2D ARRAYS</span><span>MATRICES</span></div>
                     <details class="code-drawer">
-                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <summary>OPEN SOURCE FILE</summary>
                         <div class="drawer-body">
-                            <img src="MatrixSums.jpg" alt="MatrixSums.java Codesnap" class="codesnap-img" loading="lazy">
+                            
                             <div class="source-heading">SOURCE CODE // MatrixSums.java</div>
                             <pre><code>import java.util.Scanner;
 
@@ -322,13 +338,17 @@ public class MatrixSums {
                         <span class="panel-label">MIDTERM TASK 02 // GRADES</span>
                         <span class="project-badge">JAVA</span>
                     </div>
+                    <div class="project-preview">
+                        <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 02</span></div>
+                        <img src="GradeManagement3D.png" alt="GradeManagement3D.java Codesnap" class="codesnap-img" loading="lazy">
+                    </div>
                     <h3>GradeManagement3D.java</h3>
                     <p class="project-desc">Stores grades for two sections, three students per section, and three subjects using a 3D array. Calculates each student average and each section average.</p>
                     <div class="tech-tags"><span>JAVA</span><span>GRADE MANAGEMENT</span></div>
                     <details class="code-drawer">
-                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <summary>OPEN SOURCE FILE</summary>
                         <div class="drawer-body">
-                            <img src="GradeManagement3D.jpg" alt="GradeManagement3D.java Codesnap" class="codesnap-img" loading="lazy">
+                            
                             <div class="source-heading">SOURCE CODE // GradeManagement3D.java</div>
                             <pre><code>import java.util.Scanner;
 
@@ -386,13 +406,17 @@ public class GradeManagement3D {
                         <span class="panel-label">MIDTERM TASK 03 // METHODS</span>
                         <span class="project-badge">JAVA</span>
                     </div>
+                    <div class="project-preview">
+                        <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 03</span></div>
+                        <img src="StudentGradeMan.png" alt="StudentGradeMan.java Codesnap" class="codesnap-img" loading="lazy">
+                    </div>
                     <h3>StudentGradeMan.java</h3>
                     <p class="project-desc">Collects student details and three subject grades, calculates the average, and converts it into letter or numeric equivalents with remarks.</p>
                     <div class="tech-tags"><span>JAVA</span><span>METHODS</span><span>SWITCH</span></div>
                     <details class="code-drawer">
-                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <summary>OPEN SOURCE FILE</summary>
                         <div class="drawer-body">
-                            <img src="StudentGradeMan.jpg" alt="StudentGradeMan.java Codesnap" class="codesnap-img" loading="lazy">
+                            
                             <div class="source-heading">SOURCE CODE // StudentGradeMan.java</div>
                             <pre><code>import java.util.Scanner;
 
@@ -505,13 +529,17 @@ public class StudentGradeMan {
                         <span class="panel-label">MIDTERM TASK 04 // RECURSION</span>
                         <span class="project-badge">JAVA</span>
                     </div>
+                    <div class="project-preview">
+                        <div class="preview-label"><span>VISUAL RECORD</span><span>IMG / 04</span></div>
+                        <img src="RangeSumRecursion.png" alt="RangeSumRecursion.java Codesnap" class="codesnap-img" loading="lazy">
+                    </div>
                     <h3>RangeSumRecursion.java</h3>
                     <p class="project-desc">Recursively adds the integers within a given range, with input validation and exception handling.</p>
                     <div class="tech-tags"><span>JAVA</span><span>RECURSION</span><span>TRY-CATCH</span></div>
                     <details class="code-drawer">
-                        <summary>VIEW SOURCE CODE &amp; CODESNAP</summary>
+                        <summary>OPEN SOURCE FILE</summary>
                         <div class="drawer-body">
-                            <img src="RangeSumRecursion.jpg" alt="RangeSumRecursion.java Codesnap" class="codesnap-img" loading="lazy">
+                            
                             <div class="source-heading">SOURCE CODE // RangeSumRecursion.java</div>
                             <pre><code>import java.util.InputMismatchException;
 import java.util.Scanner;
@@ -573,5 +601,47 @@ public class RangeSumRecursion {
         <p class="copyright">© 2026 ADRIEL GARCIA. ALL RIGHTS RESERVED.</p>
     </footer>
 
+<script>
+(() => {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const progress = document.querySelector('.scroll-progress span');
+    const updateProgress = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
+    };
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+
+    // Reveal sections and project records as they enter the viewport.
+    const revealTargets = document.querySelectorAll('.section, .project-card, .skill-card, .education-card');
+    if ('IntersectionObserver' in window && !reduceMotion) {
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+        revealTargets.forEach((el) => {
+            el.classList.add('reveal-on-scroll');
+            observer.observe(el);
+        });
+    } else {
+        revealTargets.forEach(el => el.classList.add('is-visible'));
+    }
+
+    // Keep the project archive tidy: only one source drawer open at a time.
+    document.querySelectorAll('.code-drawer').forEach((drawer) => {
+        drawer.addEventListener('toggle', () => {
+            if (drawer.open) {
+                document.querySelectorAll('.code-drawer[open]').forEach((other) => {
+                    if (other !== drawer) other.open = false;
+                });
+            }
+        });
+    });
+})();
+</script>
 </body>
 </html>
