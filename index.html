@@ -82,22 +82,6 @@
                     <span>001 / AG</span>
                 </div>
 
-                <div class="hero-system-display" aria-label="Decorative mobile suit system schematic">
-                    <div class="schematic-heading"><span>UNIT SYSTEM / REZEL FRAME</span><span class="schematic-live"><i></i> SCANNING</span></div>
-                    <div class="schematic-body">
-                        <div class="schematic-readout"><small>FRAME</small><strong>RGZ-95</strong><small>TRANSFORMABLE</small><strong>MS / WAVE RIDER</strong></div>
-                        <svg class="mobile-suit-schematic" viewBox="0 0 180 210" role="img" aria-label="Abstract mobile suit technical silhouette">
-                            <g class="schematic-rings" fill="none" stroke="currentColor" stroke-width=".8"><circle cx="90" cy="103" r="76" stroke-dasharray="3 5"/><circle cx="90" cy="103" r="58"/><path d="M90 12v182M8 103h164M28 41l124 124M152 41L28 165" opacity=".45"/></g>
-                            <g class="schematic-mecha" fill="#397f86" stroke="#a6e5e8" stroke-width="1.4" stroke-linejoin="round">
-                                <path d="M73 26l17-13 17 13-5 20H78z"/><path d="M79 31h22l-3 10H82z" fill="#dce8e8"/><path d="M67 48l23-9 23 9 9 35-12 19H70L58 83z"/><path d="M77 54h26l-4 24H81z" fill="#dce8e8"/><path d="M58 55L40 62 28 91l12 8 17-22M122 55l18 7 12 29-12 8-17-22"/><path d="M72 101l-8 35 8 19h16l2-39 2 39h16l8-19-8-35z"/><path d="M72 154l-12 30 6 8 17-4 7-27M108 154l12 30-6 8-17-4-7-27"/><path d="M35 66l-8-13-8 5 5 22M145 66l8-13 8 5-5 22" fill="#d94b55" stroke="#f1b0a9"/><path d="M85 84h10v13H85z" fill="#80d5e8" stroke="#e8c85b"/>
-                            </g>
-                            <path class="schematic-scanline" d="M18 72h144" fill="none" stroke="#80d5e8" stroke-width="1.5"/>
-                        </svg>
-                        <div class="schematic-readout right"><small>ARMOR</small><strong>TEAL / WHITE</strong><small>ASSIST SYSTEM</small><strong>EX-S INSPIRED</strong><div class="schematic-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
-                    </div>
-                    <div class="schematic-footer"><span>AE / UC TECHNICAL DIVISION</span><span>NO. 001-95</span></div>
-                </div>
-
                 <div class="panel-content">
 
                     <div class="record-item">
@@ -281,10 +265,7 @@
                 <span><i class="legend-dot amber"></i> JAVA / ACADEMIC RECORD</span>
                 <span>4 RECORDS FOUND</span>
             </div>
-            <div class="lab-submission-note hud-corners">
-                <div><span class="panel-label">SUBMISSION FORMAT / COURSE REQUIREMENTS</span><strong>LAB RECORDS 01–04</strong><p>Open each lab documentation panel for its problem statement, algorithm, output screenshot slot, and reflection prompt. The complete Java source is available separately under OPEN SOURCE FILE.</p></div>
-                <div class="lab-folder-tree"><span>LAB_FOLDER/</span><span>├─ Laboratory_Documentation.pdf</span><span>├─ Source_Code/</span><span>│  ├─ MatrixSums.java</span><span>│  ├─ GradeManagement3D.java</span><span>│  ├─ StudentGradeMan.java</span><span>│  └─ RangeSumRecursion.java</span><span>└─ Screenshots/</span><span>   └─ *_Output.png</span></div>
-            </div>
+
             <div class="projects-grid">
                 <article class="project-card hud-corners">
                     <div class="project-top">
@@ -302,7 +283,7 @@
                         <div class="lab-doc-body">
                             <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that accepts nine integer values and stores them in a 3×3 matrix. Calculate and display the sum of each row, each column, and both diagonals. Allow the user to enter another matrix when requested.</p></section>
                             <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Create a 3×3 integer matrix and arrays for row and column totals.</li><li>Use nested loops to read the nine values from the user.</li><li>Traverse the matrix again, adding each value to its row and column total.</li><li>When the row and column indexes match, add the value to the first diagonal. When their sum equals 2, add it to the opposite diagonal.</li><li>Display the matrix and all calculated totals.</li><li>Ask whether the user wants to repeat the input process.</li></ol></section>
-                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot of the program running in the console to <code>Screenshots/MatrixSums_Output.png</code>.</p></div></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot of the program running in the console to <code>MatrixSums_Output.png</code>.</p></div></section>
                             <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about 2D arrays and nested loops? Which part of calculating the row, column, or diagonal totals required the most attention?</p></section>
                         </div>
                     </details>
@@ -393,7 +374,7 @@ public class MatrixSums {
                         <div class="lab-doc-body">
                             <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that records grades for two sections, with three students in each section and three subjects for every student: Java, Database, and Networking. Calculate each student's average and the average grade for each section.</p></section>
                             <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Declare constants for two sections, three students, and three subjects.</li><li>Create a 3D array to store each grade using section, student, and subject indexes.</li><li>Use nested loops to move through every section, student, and subject.</li><li>Read each grade and add it to the current student's total and the section total.</li><li>Divide the student's total by the number of subjects and display the student's average.</li><li>After all students in a section are processed, divide the section total by the number of grades entered and display the section average.</li></ol></section>
-                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing the entered grades and calculated averages to <code>Screenshots/GradeManagement3D_Output.png</code>.</p></div></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing the entered grades and calculated averages to <code>GradeManagement3D_Output.png</code>.</p></div></section>
                             <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about organizing data in a 3D array? How did the nested loops help process each section, student, and subject?</p></section>
                         </div>
                     </details>
@@ -471,7 +452,7 @@ public class GradeManagement3D {
                         <div class="lab-doc-body">
                             <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that accepts a student's number, name, course, year level, and three grades. Calculate the average, then let the user choose to display a letter-grade equivalent or a numeric-grade equivalent. Display the student's information, grade equivalent, and pass/fail remarks.</p></section>
                             <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Collect the student's identification details using Scanner.</li><li>Use a loop to read three grades and calculate their total.</li><li>Divide the total by three to get the average.</li><li>Ask whether the user wants a letter or numeric equivalent.</li><li>Call <code>studInfo()</code> to display the student's details.</li><li>Call <code>getEquiv()</code>, which uses a switch statement and grade-range conditions to determine the selected equivalent.</li><li>Display the average, equivalent, and remarks based on whether the average is at least 75.</li></ol></section>
-                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing the student details, average, selected equivalent, and remarks to <code>Screenshots/StudentGradeMan_Output.png</code>.</p></div></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing the student details, average, selected equivalent, and remarks to <code>StudentGradeMan_Output.png</code>.</p></div></section>
                             <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about methods, parameters, return values, and switch statements? What did you need to check when converting an average into a grade equivalent?</p></section>
                         </div>
                     </details>
@@ -604,7 +585,7 @@ public class StudentGradeMan {
                         <div class="lab-doc-body">
                             <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that asks for a starting and ending integer, validates that both are two-digit numbers, and calculates the sum of all integers in the inclusive range using recursion. Handle non-integer input and invalid number ranges.</p></section>
                             <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Ask the user for the starting and ending numbers.</li><li>Check that both values are between 10 and 99. If not, throw an IllegalArgumentException.</li><li>Call <code>addRangeOfNumbers(start, end)</code>.</li><li>Use the base case <code>start &gt; end</code> to return zero.</li><li>Otherwise, return the current start value plus a recursive call using <code>start + 1</code>.</li><li>Display the resulting sum.</li><li>Catch invalid integer input and invalid two-digit values, then close the Scanner in the finally block.</li></ol></section>
-                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing a successful range calculation to <code>Screenshots/RangeSumRecursion_Output.png</code>. Include an invalid-input test if required.</p></div></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing a successful range calculation to <code>RangeSumRecursion_Output.png</code>. Include an invalid-input test if required.</p></div></section>
                             <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about recursive methods and base cases? How does the program respond to invalid input, and why is the base case necessary?</p></section>
                         </div>
                     </details>
