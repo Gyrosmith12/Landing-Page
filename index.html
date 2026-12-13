@@ -273,14 +273,17 @@
             <p class="eyebrow">04 / DEVELOPMENT RECORD</p>
             <h2>LEARNING &amp; PROJECTS<span>.</span></h2>
             <p class="section-description">
-                A collection of Java coursework and programming exercises.
-                Each record includes a Codesnap image and the complete Java source code.
+                A collection of Java laboratory activities. Each record includes the problem statement, algorithm, complete source code, output screenshot slot, and reflection prompt.
             </p>
 
             <div class="project-legend">
                 <span><i class="legend-dot green"></i> ARCHIVED COURSEWORK</span>
                 <span><i class="legend-dot amber"></i> JAVA / ACADEMIC RECORD</span>
                 <span>4 RECORDS FOUND</span>
+            </div>
+            <div class="lab-submission-note hud-corners">
+                <div><span class="panel-label">SUBMISSION FORMAT / COURSE REQUIREMENTS</span><strong>LAB RECORDS 01–04</strong><p>Open each lab documentation panel for its problem statement, algorithm, output screenshot slot, and reflection prompt. The complete Java source is available separately under OPEN SOURCE FILE.</p></div>
+                <div class="lab-folder-tree"><span>LAB_FOLDER/</span><span>├─ Laboratory_Documentation.pdf</span><span>├─ Source_Code/</span><span>│  ├─ MatrixSums.java</span><span>│  ├─ GradeManagement3D.java</span><span>│  ├─ StudentGradeMan.java</span><span>│  └─ RangeSumRecursion.java</span><span>└─ Screenshots/</span><span>   └─ *_Output.png</span></div>
             </div>
             <div class="projects-grid">
                 <article class="project-card hud-corners">
@@ -294,6 +297,16 @@
                     </div>
                     <h3>MatrixSums.java</h3>
                     <p class="project-desc">Accepts nine integers in a 3×3 matrix, then calculates every row sum, column sum, and both diagonal sums. It can repeat the process for another input.</p>
+                    <details class="lab-documentation">
+                        <summary><span>LAB DOCUMENTATION</span><small>ACTIVITY 01 / ARRAYS</small></summary>
+                        <div class="lab-doc-body">
+                            <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that accepts nine integer values and stores them in a 3×3 matrix. Calculate and display the sum of each row, each column, and both diagonals. Allow the user to enter another matrix when requested.</p></section>
+                            <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Create a 3×3 integer matrix and arrays for row and column totals.</li><li>Use nested loops to read the nine values from the user.</li><li>Traverse the matrix again, adding each value to its row and column total.</li><li>When the row and column indexes match, add the value to the first diagonal. When their sum equals 2, add it to the opposite diagonal.</li><li>Display the matrix and all calculated totals.</li><li>Ask whether the user wants to repeat the input process.</li></ol></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot of the program running in the console to <code>Screenshots/MatrixSums_Output.png</code>.</p></div></section>
+                            <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about 2D arrays and nested loops? Which part of calculating the row, column, or diagonal totals required the most attention?</p></section>
+                        </div>
+                    </details>
+
                     <div class="tech-tags"><span>JAVA</span><span>2D ARRAYS</span><span>MATRICES</span></div>
                     <details class="code-drawer">
                         <summary>OPEN SOURCE FILE</summary>
@@ -375,6 +388,16 @@ public class MatrixSums {
                     </div>
                     <h3>GradeManagement3D.java</h3>
                     <p class="project-desc">Stores grades for two sections, three students per section, and three subjects using a 3D array. Calculates each student average and each section average.</p>
+                    <details class="lab-documentation">
+                        <summary><span>LAB DOCUMENTATION</span><small>ACTIVITY 02 / 3D ARRAYS</small></summary>
+                        <div class="lab-doc-body">
+                            <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that records grades for two sections, with three students in each section and three subjects for every student: Java, Database, and Networking. Calculate each student's average and the average grade for each section.</p></section>
+                            <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Declare constants for two sections, three students, and three subjects.</li><li>Create a 3D array to store each grade using section, student, and subject indexes.</li><li>Use nested loops to move through every section, student, and subject.</li><li>Read each grade and add it to the current student's total and the section total.</li><li>Divide the student's total by the number of subjects and display the student's average.</li><li>After all students in a section are processed, divide the section total by the number of grades entered and display the section average.</li></ol></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing the entered grades and calculated averages to <code>Screenshots/GradeManagement3D_Output.png</code>.</p></div></section>
+                            <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about organizing data in a 3D array? How did the nested loops help process each section, student, and subject?</p></section>
+                        </div>
+                    </details>
+
                     <div class="tech-tags"><span>JAVA</span><span>GRADE MANAGEMENT</span></div>
                     <details class="code-drawer">
                         <summary>OPEN SOURCE FILE</summary>
@@ -443,6 +466,16 @@ public class GradeManagement3D {
                     </div>
                     <h3>StudentGradeMan.java</h3>
                     <p class="project-desc">Collects student details and three subject grades, calculates the average, and converts it into letter or numeric equivalents with remarks.</p>
+                    <details class="lab-documentation">
+                        <summary><span>LAB DOCUMENTATION</span><small>ACTIVITY 03 / METHODS &amp; SWITCH</small></summary>
+                        <div class="lab-doc-body">
+                            <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that accepts a student's number, name, course, year level, and three grades. Calculate the average, then let the user choose to display a letter-grade equivalent or a numeric-grade equivalent. Display the student's information, grade equivalent, and pass/fail remarks.</p></section>
+                            <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Collect the student's identification details using Scanner.</li><li>Use a loop to read three grades and calculate their total.</li><li>Divide the total by three to get the average.</li><li>Ask whether the user wants a letter or numeric equivalent.</li><li>Call <code>studInfo()</code> to display the student's details.</li><li>Call <code>getEquiv()</code>, which uses a switch statement and grade-range conditions to determine the selected equivalent.</li><li>Display the average, equivalent, and remarks based on whether the average is at least 75.</li></ol></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing the student details, average, selected equivalent, and remarks to <code>Screenshots/StudentGradeMan_Output.png</code>.</p></div></section>
+                            <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about methods, parameters, return values, and switch statements? What did you need to check when converting an average into a grade equivalent?</p></section>
+                        </div>
+                    </details>
+
                     <div class="tech-tags"><span>JAVA</span><span>METHODS</span><span>SWITCH</span></div>
                     <details class="code-drawer">
                         <summary>OPEN SOURCE FILE</summary>
@@ -566,6 +599,16 @@ public class StudentGradeMan {
                     </div>
                     <h3>RangeSumRecursion.java</h3>
                     <p class="project-desc">Recursively adds the integers within a given range, with input validation and exception handling.</p>
+                    <details class="lab-documentation">
+                        <summary><span>LAB DOCUMENTATION</span><small>ACTIVITY 04 / RECURSION</small></summary>
+                        <div class="lab-doc-body">
+                            <section class="lab-doc-block"><p class="panel-label">01 / PROBLEM STATEMENT</p><p>Create a Java program that asks for a starting and ending integer, validates that both are two-digit numbers, and calculates the sum of all integers in the inclusive range using recursion. Handle non-integer input and invalid number ranges.</p></section>
+                            <section class="lab-doc-block"><p class="panel-label">02 / PROGRAM DESCRIPTION &amp; ALGORITHM</p><ol><li>Ask the user for the starting and ending numbers.</li><li>Check that both values are between 10 and 99. If not, throw an IllegalArgumentException.</li><li>Call <code>addRangeOfNumbers(start, end)</code>.</li><li>Use the base case <code>start &gt; end</code> to return zero.</li><li>Otherwise, return the current start value plus a recursive call using <code>start + 1</code>.</li><li>Display the resulting sum.</li><li>Catch invalid integer input and invalid two-digit values, then close the Scanner in the finally block.</li></ol></section>
+                            <section class="lab-doc-block output-record"><p class="panel-label">03 / ACTUAL PROGRAM OUTPUT</p><div class="output-pending"><span>OUTPUT SCREENSHOT NOT ADDED</span><p>Upload a screenshot showing a successful range calculation to <code>Screenshots/RangeSumRecursion_Output.png</code>. Include an invalid-input test if required.</p></div></section>
+                            <section class="lab-doc-block reflection-record"><p class="panel-label">04 / REFLECTION</p><p>Complete this after running the program: What did you learn about recursive methods and base cases? How does the program respond to invalid input, and why is the base case necessary?</p></section>
+                        </div>
+                    </details>
+
                     <div class="tech-tags"><span>JAVA</span><span>RECURSION</span><span>TRY-CATCH</span></div>
                     <details class="code-drawer">
                         <summary>OPEN SOURCE FILE</summary>
