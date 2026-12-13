@@ -963,3 +963,97 @@ footer {
         flex-direction: column;
     }
 }
+
+/* FOUR-PROJECT DEVELOPMENT LOG */
+.projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.project-card {
+    min-width: 0;
+    min-height: 100%;
+}
+
+.project-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.project-card .code-drawer {
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.drawer-body {
+    min-width: 0;
+}
+
+.codesnap-img {
+    max-height: 520px;
+    object-fit: contain;
+    background: #0b1018;
+}
+
+@media (max-width: 850px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* PROJECT GRID REFINEMENTS */
+.projects-grid {
+    align-items: stretch;
+    grid-auto-rows: 1fr;
+}
+
+.project-card {
+    min-width: 0;
+    min-height: 100%;
+}
+
+.project-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.project-desc {
+    min-height: 4.8em;
+}
+
+.project-card .tech-tags {
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+.code-drawer {
+    width: 100%;
+}
+
+.source-heading {
+    color: var(--blue);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding-top: 4px;
+}
+
+.code-drawer pre {
+    max-height: 340px;
+    white-space: pre;
+    tab-size: 4;
+}
+
+.code-drawer pre code {
+    font-family: inherit;
+}
+
+@media (max-width: 850px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+    }
+
+    .project-desc {
+        min-height: 0;
+    }
+}
